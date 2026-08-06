@@ -6,6 +6,7 @@
  - Java
  - Python (on most of my projects)
   - Javascript/Typescript
+ - C++
  - PHP
  - MySQL
  - HTML/CSS
