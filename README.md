@@ -11,7 +11,7 @@
  - MySQL
  - HTML/CSS
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=CaioEmPessoa&layout=compact&langs_count=6&theme=jolly)](https://github-stats-extended.vercel.app/api/top-langs?username=CaioEmPessoa&layout=compact&langs_count=7&theme=jolly)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=CaioEmPessoa&layout=compact&langs_count=8&theme=jolly)](https://github-stats-extended.vercel.app/api/top-langs?username=CaioEmPessoa&layout=compact&langs_count=8&theme=jolly)
 
 
 ## My Skills:
