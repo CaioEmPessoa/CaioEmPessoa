@@ -30,4 +30,4 @@
 ## You can reach me on:
 
 <br>
-<a href="https://www.linkedin.com/in/caio-polonio-848b94218"><img width="50" src="https://skillicons.dev/icons?i=linkedin" alt="CSS" title="Linkedin"/>  </a>
+<a href="https://www.linkedin.com/in/caiopolonio/"><img width="50" src="https://skillicons.dev/icons?i=linkedin" alt="CSS" title="Linkedin"/>  </a>
