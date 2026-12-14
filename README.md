@@ -1,6 +1,6 @@
 ## 👋 Hi, I’m @CaioEmPessoa
 
-Love coding. Love low level programming, but forced to develop for the web xD
+Love low level programming, but forced to develop for the web xD
  
 Below there's my Github Stats, but I'm slowly moving into [git.gay]("git.gay/CaioEmPessoa") so be aware!
 
