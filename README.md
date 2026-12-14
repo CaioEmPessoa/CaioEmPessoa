@@ -1,18 +1,18 @@
 ## 👋 Hi, I’m @CaioEmPessoa
 
-### I have worked/am working on projects with these languages:
- - C
- - Appian (not on github, on work)
- - Java
- - Python (on most of my projects)
-  - Javascript/Typescript
- - C++
- - PHP
- - MySQL
- - HTML/CSS
+Love coding. Love low level programming, but forced to develop for the web xD
+ 
+Below there's my Github Stats, but I'm slowly moving into [git.gay]("git.gay/CaioEmPessoa") so be aware!
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=CaioEmPessoa&layout=compact&langs_count=8&theme=jolly)](https://github-stats-extended.vercel.app/api/top-langs?username=CaioEmPessoa&layout=compact&langs_count=8&theme=jolly)
 
+I don't have a favorite language, just the best tool for the job:
+- Python for simple stuff that I want to be done fast (mostly old projects and/or my Computer Science assignments);
+- Typescript/React for front-end websites;
+- Java/Spring for back-end;
+- C and Rust for hardware-specific programming. I'm used to develop for ESP32 and for the 3ds.
+
+Also, on a note, I have worked in my job with "Appian" and currently I build front-ends with Angular. And yeah, I know how to use AI and stuff.
 
 ## My Skills:
 
