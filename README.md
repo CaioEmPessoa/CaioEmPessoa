@@ -2,7 +2,7 @@
 
 Love low level programming, but forced to develop for the web xD
  
-Below there's my Github Stats, but I'm slowly moving into [git.gay]("https://git.gay/CaioEmPessoa") so be aware!
+Below there's my Github Stats, but I'm slowly moving into [git.gay](https://git.gay/CaioEmPessoa) so be aware!
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=CaioEmPessoa&layout=compact&langs_count=8&theme=jolly)](https://github-stats-extended.vercel.app/api/top-langs?username=CaioEmPessoa&layout=compact&langs_count=8&theme=jolly)
 
